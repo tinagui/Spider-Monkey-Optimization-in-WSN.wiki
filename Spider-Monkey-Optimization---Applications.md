@@ -1,4 +1,4 @@
-| No. | Application | Year |
+| No. | Applications | Year |
 | --- | --- | --- |
 | 1 | Modified position update based spider monkey optimization | 2014 |
 | 2 | Self-adaptive Spider Monkey Optimization | 2014 |
